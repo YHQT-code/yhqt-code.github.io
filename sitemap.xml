@@ -2,12 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yhqt-code.github.io/</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-labs/</loc></url>
+  <url><loc>https://yhqt-code.github.io/hanziva-labs/contribute/</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-ridge-relay/</loc></url>
+  <url><loc>https://yhqt-code.github.io/hanziva-ridge-relay/zh/</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-ridge-relay/embed/</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-storygraph/</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-storygraph/demo/</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-storygraph/workbench/</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-storygraph/guides/twee.html</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-bundlediff/</loc></url>
+  <url><loc>https://yhqt-code.github.io/hanziva-bundlediff/guides/same-size.html</loc></url>
   <url><loc>https://yhqt-code.github.io/hanziva-datakit/</loc></url>
 </urlset>
