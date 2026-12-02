@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HANZIVA Labs | Play and discover open-source projects</title>
-  <meta name="description" content="Play a daily path puzzle, explore a branching story, or try tools for comparing files and working with data. All projects are open source.">
+  <title>HANZIVA Labs | Local-first data &amp; verifiable delivery tools</title>
+  <meta name="description" content="Local-first open-source tools for reconciling CSVs, cleaning tabular data, and verifying file deliveries with SHA-256 manifests and receipts.">
   <meta name="theme-color" content="#14202a">
   <link rel="canonical" href="https://yhqt-code.github.io/">
   <link rel="alternate" type="application/atom+xml" title="HANZIVA Labs project updates" href="/hanziva-labs/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="HANZIVA Labs">
-  <meta property="og:title" content="Play and discover open-source projects | HANZIVA Labs">
-  <meta property="og:description" content="Start with Ridge Relay, a daily mountain puzzle, then explore branching stories and practical file and data tools.">
+  <meta property="og:title" content="Local-first data &amp; verifiable delivery tools | HANZIVA Labs">
+  <meta property="og:description" content="Reconcile CSVs by key, audit joins before merging, and verify file deliveries with SHA-256 manifests—directly in your browser, CLI, CI, or MCP client.">
   <meta property="og:url" content="https://yhqt-code.github.io/">
-  <meta property="og:image" content="https://yhqt-code.github.io/assets/ridge-relay.jpg">
+  <meta property="og:image" content="https://yhqt-code.github.io/assets/datakit-compare.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="An example Ridge Relay board and its route rules">
+  <meta property="og:image:alt" content="DataKit CSV Compare showing row change counts and key-matched cell diffs with leading zeroes preserved">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -26,6 +26,7 @@
     <a class="brand" href="/">HANZIVA <span>Labs</span></a>
     <nav aria-label="Main navigation">
       <a href="/hanziva-labs/">All projects</a>
+      <a href="/hanziva-labs/datakit/compare/">CSV Compare</a>
       <a href="https://github.com/YHQT-code">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -33,38 +34,37 @@
   <main id="main" tabindex="-1">
     <div class="hero wrap">
       <div class="intro">
-        <h1>Open source you can <em>try today.</em></h1>
-        <p>Find the one path from base to summit in today’s Ridge Relay puzzle, or share seven dated boards as a weekly challenge.</p>
+        <h1>Local-first tools for <em>data &amp; files.</em></h1>
+        <p>Compare CSVs by key, audit joins before merging, clean messy tables with DataKit, and catch silent file edits with SHA-256 manifests—without uploading your files.</p>
         <div class="actions">
-          <a class="button" href="/hanziva-ridge-relay/">Play Ridge Relay <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="/hanziva-ridge-relay/weekly/">Weekly challenge</a>
-          <a class="text-link" href="/hanziva-ridge-relay/es/" lang="es">Jugar en español</a>
-          <a class="text-link" href="/hanziva-labs/">Browse the catalog</a>
+          <a class="button" href="/hanziva-labs/datakit/compare/">Compare CSVs now <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="/hanziva-labs/datakit/join/">Audit a CSV join</a>
+          <a class="text-link" href="/hanziva-labs/datakit/">DataKit workbench</a>
+          <a class="text-link" href="/hanziva-labs/">Browse catalog</a>
         </div>
-        <p class="chinese" lang="zh-CN"><a href="/hanziva-ridge-relay/?lang=zh">玩中文版每日谜题</a>、<a href="/hanziva-ridge-relay/weekly/?lang=zh">参加每周挑战</a>，或<a href="/hanziva-labs/">浏览开源项目</a>。</p>
+        <p class="chinese" lang="zh-CN">中文免安装入口：<a href="/hanziva-labs/datakit/compare/zh/">CSV 对账工具</a> · <a href="/hanziva-labs/datakit/join/zh/">CSV 合并预检</a> · <a href="/hanziva-datakit/">DataKit 演示</a> · <a href="/hanziva-labs/">全部开源项目</a></p>
       </div>
 
       <figure class="preview">
-        <img src="assets/ridge-relay.jpg" width="1200" height="630" alt="An example Ridge Relay board, with row counts, blocked tiles, and route rules">
-        <figcaption><strong>Ridge Relay</strong><span>A daily route puzzle</span></figcaption>
+        <img src="assets/datakit-compare.jpg" width="1200" height="630" alt="DataKit CSV Compare sample showing added, removed, modified, and unchanged rows with exact text keys">
+        <figcaption><strong>DataKit CSV Compare</strong><span>Exact text keys · runs locally in your browser</span></figcaption>
       </figure>
     </div>
 
     <section class="projects wrap" aria-labelledby="projects-title">
-      <h2 id="projects-title">Explore another project</h2>
+      <h2 id="projects-title">Core tools &amp; demos</h2>
       <div class="project-list">
         <article>
-          <h3><a href="/hanziva-storygraph/demo/">StoryGraph <span aria-hidden="true">↗</span></a></h3>
-          <p>Play a ferry story that branches with each choice.</p>
+          <h3><a href="/hanziva-bundlediff/?example=1">Verifiable file deliveries <span aria-hidden="true">↗</span></a></h3>
+          <p><a href="/hanziva-bundlediff/?example=1">BundleDiff</a>, <a href="https://github.com/YHQT-code/hanziva-fileledger">FileLedger</a>, and <a href="https://github.com/YHQT-code/hanziva-runreceipt">RunReceipt</a> create SHA-256 manifests and catch same-size file changes.</p>
         </article>
         <article>
-          <h3><a href="/hanziva-bundlediff/?example=1">BundleDiff <span aria-hidden="true">↗</span></a></h3>
-          <p>Compare folders or file manifests and <a href="/hanziva-bundlediff/guides/same-size.html">reproduce a same-size edit</a>.</p>
+          <h3><a href="/hanziva-labs/#integrations">CI, Git CLI &amp; MCP checks <span aria-hidden="true">↗</span></a></h3>
+          <p>Automate CSV reviews with <a href="https://github.com/YHQT-code/csv-review-starter">CSV Review Starter</a>, <a href="https://github.com/YHQT-code/gh-csv-compare">gh csv-compare</a>, and <a href="https://github.com/YHQT-code/hanziva-checks-mcp">HANZIVA Checks MCP</a>.</p>
         </article>
         <article>
-          <h3><a href="/hanziva-labs/datakit/">DataKit <span aria-hidden="true">↗</span></a></h3>
-          <p><a href="/hanziva-labs/datakit/compare/">Compare two CSVs by key</a>, try the seven-order repair, or open the <a href="/hanziva-datakit/" lang="zh-CN">中文演示</a>.</p>
-          <p><a href="/hanziva-labs/datakit/compare/zh/" lang="zh-CN">CSV 文件对比</a> · <a href="/hanziva-labs/datakit/join/zh/" lang="zh-CN">CSV 合并预检</a></p>
+          <h3><a href="/hanziva-labs/#interactive">Independent interactive demos <span aria-hidden="true">↗</span></a></h3>
+          <p>Standalone works in maintenance mode: <a href="/hanziva-ridge-relay/">Ridge Relay</a> daily route puzzle and <a href="/hanziva-storygraph/workbench/">StoryGraph</a> branching-story checker.</p>
         </article>
       </div>
     </section>
@@ -72,6 +72,7 @@
 
   <footer class="footer wrap">
     <a href="/hanziva-labs/">HANZIVA Labs project catalog</a>
+    <a href="https://github.com/YHQT-code/hanziva-labs/blob/main/PORTFOLIO.md">Portfolio &amp; governance</a>
     <a href="/hanziva-labs/contribute/">Contribute</a>
     <a href="/hanziva-labs/feed.xml">Project updates</a>
   </footer>

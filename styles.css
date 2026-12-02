@@ -47,7 +47,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
   font: 400 clamp(3.5rem, 6.5vw, 6.3rem) / .97 Georgia, serif;
   letter-spacing: -.048em;
 }
-.intro h1 em { color: var(--gold); font-weight: 400; white-space: nowrap; }
+.intro h1 em { color: var(--gold); font-weight: 400; }
 .intro > p { max-width: 38ch; margin-top: 1.45rem; color: var(--muted); font-size: 1.1rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.75rem; }
 .button { display: inline-flex; align-items: center; gap: .65rem; min-height: 2.9rem; padding: .55rem 1rem; border-radius: .2rem; background: var(--gold); color: var(--night); font-weight: 740; text-decoration: none; }

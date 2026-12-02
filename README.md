@@ -6,4 +6,4 @@ Run `python3 -m http.server 8000 --bind 127.0.0.1` here to preview the homepage 
 
 `robots.txt` points crawlers to the root `sitemap.xml`. Add a page after its primary public URL returns a successful response. Keep one clean URL per indexable page and omit query variants, feeds, asset URLs, and dates without an authoritative source.
 
-Homepage code and copy are available under the [MIT license](LICENSE). The Ridge Relay preview is copied unchanged from that project's `assets/preview.jpg` and retains its [original MIT notice](assets/LICENSE.ridge-relay.txt).
+Homepage code and copy are available under the [MIT license](LICENSE). The DataKit CSV Compare hero preview (`assets/datakit-compare.jpg`) is captured from the built-in sample in `hanziva-labs` under MIT license; `assets/ridge-relay.jpg` retains its [original MIT notice](assets/LICENSE.ridge-relay.txt).
